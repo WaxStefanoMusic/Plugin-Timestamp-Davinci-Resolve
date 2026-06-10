@@ -21,7 +21,7 @@ import sys
 # Versione e auto-aggiornamento
 # ---------------------------------------------------------------------------
 VERSION = "1.0.0"
-UPDATE_REPO = "WaxStefanoMusic/Plugin-Timestamp-Davinci-Resolve"
+UPDATE_REPO = "WaxStefanoMusic/Plugin-Timestamp-DaVinci-Releases"
 UPDATE_CHECK_TIMEOUT = 4   # secondi per la chiamata API
 UPDATE_DOWNLOAD_TIMEOUT = 20
 CHECK_FOR_UPDATES = True   # impostare a False per disattivare il controllo
@@ -47,7 +47,9 @@ def get_resolve():
     except NameError:
         pass
     try:
-        import DaVinciResolveScript as dvr  # disponibile se le env var sono impostate
+        # Modulo fornito da DaVinci Resolve a runtime; il linter non lo trova
+        # nel Python di sistema, da qui il type: ignore.
+        import DaVinciResolveScript as dvr  # type: ignore[import-not-found]
         return dvr.scriptapp("Resolve")
     except Exception:
         return None
