@@ -21,7 +21,7 @@ import sys
 # Versione e auto-aggiornamento
 # ---------------------------------------------------------------------------
 VERSION = "1.0.0"
-UPDATE_REPO = "WaxStefanoMusic/Plugin-Timestamp-DaVinci-Releases"
+UPDATE_REPO = "WaxStefanoMusic/Plugin-Timestamp-DaVinci"
 UPDATE_CHECK_TIMEOUT = 4   # secondi per la chiamata API
 UPDATE_DOWNLOAD_TIMEOUT = 20
 CHECK_FOR_UPDATES = True   # impostare a False per disattivare il controllo

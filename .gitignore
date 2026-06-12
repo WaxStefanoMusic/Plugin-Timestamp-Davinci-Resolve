@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.bak
+*.new
+.DS_Store
+Thumbs.db
+*.txt
+!LEGGIMI*.txt
+.vscode/
+.idea/
